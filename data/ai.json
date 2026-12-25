@@ -38,6 +38,15 @@
     "author": "Justin MONDJI",
     "date_added": "2025-10-31",
     "utilisation": "Je l'utilise pour créer mes présentations PowerPoint."
+  },
+  {
+    "id": 5,
+    "name": "9RouterX",
+    "description": "Passerelle LLM open-source auto-hébergée en un seul binaire Go (MIT) permettant de traduire les API OpenAI, Anthropic et Gemini, d'accéder à 248 modèles gratuits sur 37 fournisseurs et de réduire la consommation de tokens avec failover automatique.",
+    "link": "https://9routerx.yanstd.dev/",
+    "category": "Développement",
+    "author": "yanstd888",
+    "date_added": "2026-12-26",
+    "utilisation": "Je l'exécute localement sur 127.0.0.1:20128 pour connecter Claude Code, Cursor ou Cline à plusieurs fournisseurs LLM gratuits et payants avec basculement automatique et contrôle de budget."
   }
-
 ]
